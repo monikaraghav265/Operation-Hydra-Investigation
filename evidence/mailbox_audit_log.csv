@@ -1,0 +1,19 @@
+timestamp_ist,user,operation,client_ip,country_sim,user_agent,result,details
+2026-10-05 09:12:44,nidhi.sharma@vardhanagro.example,UserLoggedIn,203.0.113.10,IN,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/129.0,Success,Office network login
+2026-10-05 18:40:02,nidhi.sharma@vardhanagro.example,UserLoggedIn,203.0.113.10,IN,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/129.0,Success,Office network login
+2026-10-06 09:05:31,nidhi.sharma@vardhanagro.example,UserLoggedIn,203.0.113.10,IN,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/129.0,Success,Office network login
+2026-10-06 10:57:12,nidhi.sharma@vardhanagro.example,UserLoginFailed,192.0.2.88,NL,python-requests/2.31.0,Failure,Wrong MFA method attempted
+2026-10-06 10:58:03,nidhi.sharma@vardhanagro.example,UserLoggedIn,192.0.2.88,NL,python-requests/2.31.0,Success,Legacy auth (IMAP/basic) - MFA not enforced for legacy protocol
+2026-10-06 11:03:47,nidhi.sharma@vardhanagro.example,New-InboxRule,192.0.2.88,NL,python-requests/2.31.0,Success,"Name='..' ; SubjectOrBodyContainsWords='invoice,payment,bank,remittance,kesar' ; ForwardTo='sync.archive@mailbox-relay.example' ; MoveToFolder='RSS Feeds' ; MarkAsRead=True"
+2026-10-06 11:10:25,nidhi.sharma@vardhanagro.example,MailItemsAccessed,192.0.2.88,NL,python-requests/2.31.0,Success,Bind operation - 412 items (Inbox; Sent Items)
+2026-10-06 11:22:09,nidhi.sharma@vardhanagro.example,Set-Mailbox,192.0.2.88,NL,python-requests/2.31.0,Success,AuditBypass attempt - denied by policy
+2026-10-07 14:18:52,nidhi.sharma@vardhanagro.example,UserLoggedIn,192.0.2.88,NL,Mozilla/5.0 (X11; Linux x86_64) Firefox/118.0,Success,OneDrive web session
+2026-10-07 14:20:31,nidhi.sharma@vardhanagro.example,FileDownloaded,192.0.2.88,NL,Mozilla/5.0 (X11; Linux x86_64) Firefox/118.0,Success,/Shared/HR/Employee_KYC_Records_2026.xlsx (214 KB; 63 employees - PAN/Aadhaar/bank)
+2026-10-07 14:21:05,nidhi.sharma@vardhanagro.example,FileDownloaded,192.0.2.88,NL,Mozilla/5.0 (X11; Linux x86_64) Firefox/118.0,Success,/Shared/Finance/Vendor_Master_BankDetails.xlsx (88 KB; 41 vendors)
+2026-10-07 14:23:40,nidhi.sharma@vardhanagro.example,FileDownloaded,192.0.2.88,NL,Mozilla/5.0 (X11; Linux x86_64) Firefox/118.0,Success,/Shared/Finance/Letterhead_and_Signatures.docx (1.2 MB)
+2026-10-09 09:30:12,nidhi.sharma@vardhanagro.example,MailItemsAccessed,192.0.2.88,NL,python-requests/2.31.0,Success,Message KL-2210-0909 (Kesar invoices) read via forwarded copy
+2026-10-12 15:48:20,nidhi.sharma@vardhanagro.example,UserLoggedIn,192.0.2.131,DE,python-requests/2.31.0,Success,Legacy auth (IMAP/basic)
+2026-10-12 16:21:37,nidhi.sharma@vardhanagro.example,SoftDelete,192.0.2.131,DE,python-requests/2.31.0,Success,"Deleted genuine vendor follow-up 'Re: INV-KL-2210 - please confirm payment date' from accounts@kesarlogistics.example"
+2026-10-13 11:31:58,nidhi.sharma@vardhanagro.example,SoftDelete,192.0.2.131,DE,python-requests/2.31.0,Success,"Deleted Sent Items copy of reply to arvind.md.office@securemail-box.example"
+2026-10-16 12:30:14,nidhi.sharma@vardhanagro.example,SoftDelete,192.0.2.131,DE,python-requests/2.31.0,Success,"Deleted bank alert 'RTGS debit Rs 38,00,000' notification"
+2026-10-20 15:12:00,it.admin@vardhanagro.example,Remove-InboxRule,203.0.113.10,IN,PowerShell/7.4,Success,Incident response - malicious rule '..' removed; sessions revoked; password reset

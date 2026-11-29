@@ -1,0 +1,49 @@
+Received: from mx1.vardhanagro.example (10.20.1.5) by mbx01.vardhanagro.example
+ (10.20.1.12) with SMTP id 9c11e7d2; Mon, 12 Oct 2026 16:05:44 +0530
+Received: from smtp.kesar-logistics.example (unknown [192.0.2.131])
+ by mx1.vardhanagro.example (203.0.113.25) with ESMTPS id 3RtY8wQ0;
+ Mon, 12 Oct 2026 16:05:41 +0530
+Received: from [10.8.0.14] (unknown [10.8.0.14]) by smtp.kesar-logistics.example
+ with ESMTPSA; Mon, 12 Oct 2026 10:35:37 +0000
+Authentication-Results: mx1.vardhanagro.example;
+ spf=pass smtp.mailfrom=accounts@kesar-logistics.example;
+ dkim=none;
+ dmarc=none header.from=kesar-logistics.example
+Return-Path: <accounts@kesar-logistics.example>
+From: "Rakesh Bansal | Kesar Logistics" <accounts@kesar-logistics.example>
+Reply-To: accounts@kesar-logistics.example
+To: nidhi.sharma@vardhanagro.example
+Subject: RE: INV-KL-2210 and INV-KL-2234 - Updated bank account details
+In-Reply-To: <KL-2210-0909@kesarlogistics.example>
+Date: Mon, 12 Oct 2026 10:35:37 +0000
+Message-ID: <a7f3c2e1.0b44@kesar-logistics.example>
+X-Mailer: Microsoft Outlook 16.0
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="==HYDRA-B1=="
+X-Coursework-Note: SIMULATED EVIDENCE - fictional data for Operation Hydra assignment
+
+--==HYDRA-B1==
+Content-Type: text/plain; charset="utf-8"
+
+Dear Nidhi ji,
+
+Due to our annual GST audit, our old current account is temporarily frozen.
+Kindly release payment for INV-KL-2210 (Rs 48,00,000) and INV-KL-2234
+(Rs 38,00,000) only to our new account mentioned in the attached letter.
+
+Please do not use the old account, payments to it will bounce.
+This is urgent as our trucks are held at the port.
+
+Regards,
+Rakesh Bansal
+Accounts Head, Kesar Logistics
+
+--==HYDRA-B1==
+Content-Type: application/pdf; name="Bank_Change_Letter_KL.pdf"
+Content-Disposition: attachment; filename="Bank_Change_Letter_KL.pdf"
+Content-Transfer-Encoding: base64
+
+U0lNVUxBVEVEIEFUVEFDSE1FTlQgLSBPcGVyYXRpb24gSHlkcmEgY291cnNld29yayBkYXRhc2V0
+LgpMZXR0ZXI6IENoYW5nZSBvZiBiYW5rIGFjY291bnQgZm9yIEtlc2FyIExvZ2lzdGljcyAoRk9S
+R0VEKS4KTmV3IEEvQzogWFhYWFhYWFg3NzMxICBJRlNDOiBGSUNUMDAwMTIwNwo=
+--==HYDRA-B1==--

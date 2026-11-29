@@ -1,0 +1,34 @@
+Received: from mx1.vardhanagro.example (10.20.1.5) by mbx01.vardhanagro.example
+ (10.20.1.12) with SMTP id 0d3f7a21; Fri, 9 Oct 2026 09:30:12 +0530
+Received: from mail.kesarlogistics.example (mail.kesarlogistics.example [203.0.113.77])
+ by mx1.vardhanagro.example (203.0.113.25) with ESMTPS id 5ZpQ1vB7;
+ Fri, 9 Oct 2026 09:30:10 +0530
+Received: from WS-KL-ACC02 (10.50.2.31) by mail.kesarlogistics.example
+ with ESMTPSA; Fri, 9 Oct 2026 04:00:06 +0000
+Authentication-Results: mx1.vardhanagro.example;
+ spf=pass smtp.mailfrom=accounts@kesarlogistics.example;
+ dkim=pass header.d=kesarlogistics.example;
+ dmarc=pass header.from=kesarlogistics.example
+Return-Path: <accounts@kesarlogistics.example>
+From: "Rakesh Bansal | Kesar Logistics" <accounts@kesarlogistics.example>
+To: nidhi.sharma@vardhanagro.example
+Subject: INV-KL-2210 and INV-KL-2234 - September freight invoices
+Date: Fri, 9 Oct 2026 04:00:06 +0000
+Message-ID: <KL-2210-0909@kesarlogistics.example>
+X-Mailer: Microsoft Outlook 16.0
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+X-Coursework-Note: SIMULATED EVIDENCE - fictional data for Operation Hydra assignment
+
+Dear Nidhi ji,
+
+Please find our September freight invoices:
+INV-KL-2210  Rs 48,00,000  (due 15 Oct)
+INV-KL-2234  Rs 38,00,000  (due 20 Oct)
+
+Payment to our registered account ending 2209 (Bank B, IFSC FICT0000415)
+as per vendor master. Thank you.
+
+Regards,
+Rakesh Bansal
+Accounts Head, Kesar Logistics

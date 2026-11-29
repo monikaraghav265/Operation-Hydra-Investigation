@@ -1,0 +1,16 @@
+type,value,context,first_seen_ist,source
+ipv4,192.0.2.88,Sent phishing mail E01; logged into victim mailbox; created forward rule; downloaded HR/vendor files,2026-10-06 10:42,EV-01 / EV-02
+ipv4,192.0.2.131,Sent spoofed mails E02 and E03; logged in and deleted vendor/bank evidence,2026-10-12 15:48,EV-01 / EV-02
+ipv4,198.51.100.23,Hosting of credential-harvest page m365-secure-verify.example (passive DNS - simulated),2026-10-03 22:14,OSINT (sim)
+domain,m365-secure-verify.example,Fake Microsoft 365 login page (credential harvesting),2026-10-06 10:42,EV-01 / EV-03
+domain,kesar-logistics.example,Look-alike of vendor kesarlogistics.example (hyphen added),2026-10-12 16:05,EV-01
+domain,quickmail-relay.example,Envelope sender (Return-Path) of spoofed MD mail,2026-10-13 11:15,EV-01
+domain,securemail-box.example,Reply-To used to divert replies from spoofed MD mail,2026-10-13 11:15,EV-01
+domain,mailbox-relay.example,External forwarding destination in malicious inbox rule,2026-10-06 11:03,EV-02
+email,sync.archive@mailbox-relay.example,Forwarding address in hidden inbox rule named '..',2026-10-06 11:03,EV-02
+email,arvind.md.office@securemail-box.example,Fake MD reply address,2026-10-13 11:15,EV-01
+url,hxxps://m365-secure-verify[.]example/owa/auth/login.php,Phishing landing page,2026-10-06 10:51,EV-03
+sha256,68bc8365df2b95b1e5db1f84eed6168c41ba3b4b5992a58b71998ffc02b5825c,Bank_Change_Letter_KL.pdf (forged bank-change letter in E02),2026-10-12 16:05,EV-01
+user_agent,python-requests/2.31.0,Scripted IMAP/legacy-auth access to mailbox,2026-10-06 10:57,EV-02
+bank_account,M1-7731 (FictBank C),Tier-1 mule posing as 'Kesar Logistic Services',2026-10-13 13:40,EV-04
+bank_account,M2-5520 / M3-6814 / M4-9032,Tier-2 mule accounts,2026-10-13 15:02,EV-04

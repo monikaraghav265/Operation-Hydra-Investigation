@@ -1,0 +1,32 @@
+Received: from mx1.vardhanagro.example (10.20.1.5) by mbx01.vardhanagro.example
+ (10.20.1.12) with SMTP id 1b8e44f9; Tue, 13 Oct 2026 11:15:09 +0530
+Received: from relay7.quickmail-relay.example (unknown [192.0.2.131])
+ by mx1.vardhanagro.example (203.0.113.25) with ESMTP id 8HnP2cX4;
+ Tue, 13 Oct 2026 11:15:06 +0530
+Received: from [10.8.0.14] (unknown [10.8.0.14]) by relay7.quickmail-relay.example
+ with ESMTPA; Tue, 13 Oct 2026 05:45:02 +0000
+Authentication-Results: mx1.vardhanagro.example;
+ spf=softfail smtp.mailfrom=ceo.office@quickmail-relay.example;
+ dkim=none;
+ dmarc=fail (p=none) header.from=vardhanagro.example
+Return-Path: <ceo.office@quickmail-relay.example>
+From: "Arvind Vardhan (MD)" <arvind.vardhan@vardhanagro.example>
+Reply-To: arvind.md.office@securemail-box.example
+To: nidhi.sharma@vardhanagro.example
+Subject: Urgent - Kesar payment today
+Date: Tue, 13 Oct 2026 05:45:02 +0000
+Message-ID: <CAF8x21Lq0@quickmail-relay.example>
+X-Mailer: iPhone Mail (20A362)
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+X-Coursework-Note: SIMULATED EVIDENCE - fictional data for Operation Hydra assignment
+
+Nidhi,
+
+I am in the board meeting till evening and cannot take calls.
+Kesar Logistics has shared new bank details. Clear INV-KL-2210 today
+before 2 PM to the new account, the shipment is stuck. I have approved it.
+Do not discuss with anyone else, reply on this mail only once done.
+
+Sent from my iPhone
+Arvind

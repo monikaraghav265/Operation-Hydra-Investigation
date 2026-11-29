@@ -1,0 +1,8 @@
+account,role,hop,opened_on,minutes_in_to_out,final_balance_inr,status
+M1-7731,mule_tier1,1,2026-09-28,81,1550000,frozen/recoverable
+M2-5520,mule_tier2,2,2026-10-09,97,0,frozen/recoverable
+M3-6814,mule_tier2,2,2026-10-10,1149,1600000,frozen/recoverable
+M4-9032,mule_tier2,2,2026-08-19,1255,350000,frozen/recoverable
+CX-HOT1,exit_crypto,3,,,4150000,exited (lost unless traced)
+ATM-CASH,exit_cash,3,,,650000,exited (lost unless traced)
+GC-MERCH,exit_giftcard,3,,,300000,exited (lost unless traced)

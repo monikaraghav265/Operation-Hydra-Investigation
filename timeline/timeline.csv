@@ -1,0 +1,54 @@
+timestamp_ist,source,item,description
+2026-10-05 09:12:44,AUDIT,UserLoggedIn,203.0.113.10 (IN) Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/129.0 | Office network login
+2026-10-05 18:40:02,AUDIT,UserLoggedIn,203.0.113.10 (IN) Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/129.0 | Office network login
+2026-10-06 09:05:31,AUDIT,UserLoggedIn,203.0.113.10 (IN) Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/129.0 | Office network login
+2026-10-06 10:31:02,BROWSER,TYPED,Outlook - Vardhan Agro | https://mail.vardhanagro.example/owa/
+2026-10-06 10:42:14,EMAIL,E01_phish_m365_password_expiry.eml,[Action Required] Your mailbox password expires today - verify now | from Microsoft 365 Admin Center <no-reply@m365-secure-verify.example> | origin 192.0.2.88 | SUSPICIOUS
+2026-10-06 10:51:36,BROWSER-PHISH,LINK,Sign in to your account | https://m365-secure-verify.example/owa/auth/login.php?u=bmlkaGkuc2hhcm1h&t=1759727534
+2026-10-06 10:52:58,BROWSER-PHISH,FORM_SUBMIT,Verifying... | https://m365-secure-verify.example/owa/auth/verify.php
+2026-10-06 10:53:01,BROWSER,SERVER_REDIRECT,Microsoft 365 | https://www.office.com/
+2026-10-06 10:55:40,BROWSER,TYPED,Outlook - Vardhan Agro | https://mail.vardhanagro.example/owa/
+2026-10-06 10:57:12,AUDIT-ANOMALY,UserLoginFailed,192.0.2.88 (NL) python-requests/2.31.0 | Wrong MFA method attempted
+2026-10-06 10:58:03,AUDIT-ANOMALY,UserLoggedIn,192.0.2.88 (NL) python-requests/2.31.0 | Legacy auth (IMAP/basic) - MFA not enforced for legacy protocol
+2026-10-06 11:03:47,AUDIT-ANOMALY,New-InboxRule,"192.0.2.88 (NL) python-requests/2.31.0 | Name='..' ; SubjectOrBodyContainsWords='invoice,payment,bank,remittance,kesar' ; ForwardTo='sync.archive@mailbox-relay.example' ; MoveToFolder='RSS Feeds' ; MarkAsRead=True"
+2026-10-06 11:10:25,AUDIT-ANOMALY,MailItemsAccessed,192.0.2.88 (NL) python-requests/2.31.0 | Bind operation - 412 items (Inbox; Sent Items)
+2026-10-06 11:22:09,AUDIT-ANOMALY,Set-Mailbox,192.0.2.88 (NL) python-requests/2.31.0 | AuditBypass attempt - denied by policy
+2026-10-07 14:18:52,AUDIT-ANOMALY,UserLoggedIn,192.0.2.88 (NL) Mozilla/5.0 (X11; Linux x86_64) Firefox/118.0 | OneDrive web session
+2026-10-07 14:20:31,AUDIT-ANOMALY,FileDownloaded,192.0.2.88 (NL) Mozilla/5.0 (X11; Linux x86_64) Firefox/118.0 | /Shared/HR/Employee_KYC_Records_2026.xlsx (214 KB; 63 employees - PAN/Aadhaar/bank)
+2026-10-07 14:21:05,AUDIT-ANOMALY,FileDownloaded,192.0.2.88 (NL) Mozilla/5.0 (X11; Linux x86_64) Firefox/118.0 | /Shared/Finance/Vendor_Master_BankDetails.xlsx (88 KB; 41 vendors)
+2026-10-07 14:23:40,AUDIT-ANOMALY,FileDownloaded,192.0.2.88 (NL) Mozilla/5.0 (X11; Linux x86_64) Firefox/118.0 | /Shared/Finance/Letterhead_and_Signatures.docx (1.2 MB)
+2026-10-09 09:30:06,EMAIL,E04_legit_vendor_invoice_baseline.eml,INV-KL-2210 and INV-KL-2234 - September freight invoices | from Rakesh Bansal | Kesar Logistics <accounts@kesarlogistics.example> | origin 203.0.113.77 | CLEAN (baseline)
+2026-10-09 09:30:12,AUDIT-ANOMALY,MailItemsAccessed,192.0.2.88 (NL) python-requests/2.31.0 | Message KL-2210-0909 (Kesar invoices) read via forwarded copy
+2026-10-09 09:41:10,BROWSER,LINK,Vendor Master - Kesar Logistics | https://erp.vardhanagro.example/ap/vendors/KL-0041
+2026-10-12 15:48:20,AUDIT-ANOMALY,UserLoggedIn,192.0.2.131 (DE) python-requests/2.31.0 | Legacy auth (IMAP/basic)
+2026-10-12 16:05:37,EMAIL,E02_vendor_bank_change_lookalike.eml,RE: INV-KL-2210 and INV-KL-2234 - Updated bank account details | from Rakesh Bansal | Kesar Logistics <accounts@kesar-logistics.example> | origin 192.0.2.131 | SUSPICIOUS
+2026-10-12 16:14:25,BROWSER,TYPED,GST Search (simulated) | https://www.gst.gov.example/search/taxpayer?q=kesar
+2026-10-12 16:21:37,AUDIT-ANOMALY,SoftDelete,192.0.2.131 (DE) python-requests/2.31.0 | Deleted genuine vendor follow-up 'Re: INV-KL-2210 - please confirm payment date' from accounts@kesarlogistics.example
+2026-10-13 11:15:02,EMAIL,E03_md_impersonation_spoofed.eml,"Urgent - Kesar payment today | from ""Arvind Vardhan (MD)"" <arvind.vardhan@vardhanagro.example> | origin 192.0.2.131 | SUSPICIOUS"
+2026-10-13 11:31:58,AUDIT-ANOMALY,SoftDelete,192.0.2.131 (DE) python-requests/2.31.0 | Deleted Sent Items copy of reply to arvind.md.office@securemail-box.example
+2026-10-13 13:28:44,BROWSER,TYPED,FictBank A Corporate Banking | https://netbanking.fictbank-a.example/corp/login
+2026-10-13 13:36:10,BROWSER,LINK,Add Beneficiary | https://netbanking.fictbank-a.example/corp/payee/add
+2026-10-13 13:40:22,BROWSER,FORM_SUBMIT,RTGS Confirmation | https://netbanking.fictbank-a.example/corp/rtgs/confirm?ref=UTRFICT26101300481
+2026-10-13 13:40:22,TXN,T001,"VAE-0001 -> M1-7731 Rs 4,800,000 RTGS UTRFICT26101300481 INV-KL-2210"
+2026-10-13 15:02:10,TXN,T002,"M1-7731 -> M2-5520 Rs 1,900,000 IMPS SELF"
+2026-10-13 15:05:44,TXN,T003,"M1-7731 -> M3-6814 Rs 1,700,000 IMPS SELF"
+2026-10-13 15:09:30,TXN,T004,"M1-7731 -> M4-9032 Rs 1,150,000 NEFT BILL"
+2026-10-13 16:40:00,TXN,T005,"M2-5520 -> CX-HOT1 Rs 1,850,000 IMPS VDA PURCHASE"
+2026-10-13 19:12:00,TXN,T006,"M2-5520 -> ATM-CASH Rs 50,000 ATM ATM-JPR-2231"
+2026-10-14 10:15:00,TXN,T007,"M3-6814 -> ATM-CASH Rs 400,000 ATM MULTI ATM"
+2026-10-14 11:30:00,TXN,T008,"M3-6814 -> GC-MERCH Rs 300,000 CARD GIFT CARDS"
+2026-10-14 12:05:00,TXN,T009,"M4-9032 -> CX-HOT1 Rs 1,000,000 IMPS VDA PURCHASE"
+2026-10-16 12:05:51,BROWSER,TYPED,FictBank A Corporate Banking | https://netbanking.fictbank-a.example/corp/login
+2026-10-16 12:10:09,BROWSER,FORM_SUBMIT,RTGS Confirmation | https://netbanking.fictbank-a.example/corp/rtgs/confirm?ref=UTRFICT26101600917
+2026-10-16 12:10:09,TXN,T010,"VAE-0001 -> M1-7731 Rs 3,800,000 RTGS UTRFICT26101600917 INV-KL-2234"
+2026-10-16 12:30:14,AUDIT-ANOMALY,SoftDelete,"192.0.2.131 (DE) python-requests/2.31.0 | Deleted bank alert 'RTGS debit Rs 38,00,000' notification"
+2026-10-16 13:20:00,TXN,T011,"M1-7731 -> M4-9032 Rs 1,500,000 IMPS BILL"
+2026-10-16 13:24:00,TXN,T012,"M1-7731 -> M3-6814 Rs 800,000 IMPS SELF"
+2026-10-17 10:02:00,TXN,T013,"M4-9032 -> CX-HOT1 Rs 1,300,000 IMPS VDA PURCHASE"
+2026-10-17 11:45:00,TXN,T014,"M3-6814 -> ATM-CASH Rs 200,000 ATM MULTI ATM"
+2026-10-20 10:44:30,BROWSER,TYPED,National Cyber Crime Reporting Portal | https://cybercrime.gov.in/
+2026-10-20 13:55:00,FREEZE,M1-7731,Debit freeze / lien on balance
+2026-10-20 14:05:00,FREEZE,M3-6814,Debit freeze / lien on balance
+2026-10-20 14:12:00,FREEZE,M4-9032,Debit freeze / lien on balance
+2026-10-20 14:30:00,FREEZE,M2-5520,Debit freeze
+2026-10-20 15:12:00,AUDIT,Remove-InboxRule,203.0.113.10 (IN) PowerShell/7.4 | Incident response - malicious rule '..' removed; sessions revoked; password reset

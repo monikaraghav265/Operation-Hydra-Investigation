@@ -1,0 +1,10 @@
+account_id,bank_sim,holder_name_sim,opened_on,kyc_observation,role
+VAE-0001,FictBank A,Vardhan Agro Exports Pvt Ltd,2014-04-02,Genuine corporate account,victim
+KL-2209,FictBank B,Kesar Logistics (genuine vendor),2017-08-11,Genuine - registered in vendor master,genuine_vendor
+M1-7731,FictBank C,Kesar Logistic Services (sole prop.),2026-09-28,Opened online with PAN/Aadhaar of an unrelated person (identity theft); name mimics vendor; same device fingerprint as M4 at account opening,mule_tier1
+M2-5520,FictBank D,R. Kumar,2026-10-09,Video-KYC with identity of Vardhan employee E-1043 (leaked HR file),mule_tier2
+M3-6814,FictBank E,S. Meena,2026-10-10,Video-KYC with identity of Vardhan employee E-1187 (leaked HR file),mule_tier2
+M4-9032,FictBank C,Trinetra Traders,2026-08-19,Shell firm; GSTIN not active; same device fingerprint as M1 at account opening,mule_tier2
+CX-HOT1,CoinBridge VDA Exchange (fictional),Exchange hot-wallet deposit,NA,Exchange KYC for depositing user requested via LEA notice,exit_crypto
+ATM-CASH,Multiple ATMs,Cash withdrawal,NA,CCTV requested for ATM IDs in Jaipur/Bharatpur (sim),exit_cash
+GC-MERCH,E-commerce gift cards,Gift card purchases,NA,Merchant logs requested,exit_giftcard

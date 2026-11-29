@@ -1,0 +1,50 @@
+
+== E01_phish_m365_password_expiry.eml  [SUSPICIOUS]
+   from        : Microsoft 365 Admin Center <no-reply@m365-secure-verify.example>
+   return_path : <bounce@m365-secure-verify.example>
+   reply_to    : 
+   origin_ip   : 192.0.2.88
+   spf         : pass
+   dkim        : none
+   dmarc       : none
+   x_mailer    : PHPMailer 6.5.0
+   ! no valid DKIM
+   ! link text shows portal.office.com but goes to m365-secure-verify.example
+
+== E02_vendor_bank_change_lookalike.eml  [SUSPICIOUS]
+   from        : Rakesh Bansal | Kesar Logistics <accounts@kesar-logistics.example>
+   return_path : <accounts@kesar-logistics.example>
+   reply_to    : accounts@kesar-logistics.example
+   origin_ip   : 192.0.2.131
+   spf         : pass
+   dkim        : none
+   dmarc       : none
+   x_mailer    : Microsoft Outlook 16.0
+   ! no valid DKIM
+   ! look-alike of kesarlogistics.example
+   attachment : Bank_Change_Letter_KL.pdf sha256=68bc8365df2b95b1e5db1f84eed6168c41ba3b4b5992a58b71998ffc02b5825c
+
+== E03_md_impersonation_spoofed.eml  [SUSPICIOUS]
+   from        : "Arvind Vardhan (MD)" <arvind.vardhan@vardhanagro.example>
+   return_path : <ceo.office@quickmail-relay.example>
+   reply_to    : arvind.md.office@securemail-box.example
+   origin_ip   : 192.0.2.131
+   spf         : softfail
+   dkim        : none
+   dmarc       : fail
+   x_mailer    : iPhone Mail (20A362)
+   ! SPF softfail
+   ! no valid DKIM
+   ! DMARC fail - From domain spoofed
+   ! Return-Path domain quickmail-relay.example != From vardhanagro.example
+   ! Reply-To diverted to securemail-box.example
+
+== E04_legit_vendor_invoice_baseline.eml  [CLEAN (baseline)]
+   from        : Rakesh Bansal | Kesar Logistics <accounts@kesarlogistics.example>
+   return_path : <accounts@kesarlogistics.example>
+   reply_to    : 
+   origin_ip   : 203.0.113.77
+   spf         : pass
+   dkim        : pass
+   dmarc       : pass
+   x_mailer    : Microsoft Outlook 16.0

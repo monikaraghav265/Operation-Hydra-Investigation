@@ -1,0 +1,14 @@
+visit_time_ist,url,title,visit_count,transition
+2026-10-06 10:31:02,https://mail.vardhanagro.example/owa/,Outlook - Vardhan Agro,212,TYPED
+2026-10-06 10:51:36,https://m365-secure-verify.example/owa/auth/login.php?u=bmlkaGkuc2hhcm1h&t=1759727534,Sign in to your account,1,LINK
+2026-10-06 10:52:58,https://m365-secure-verify.example/owa/auth/verify.php,Verifying...,1,FORM_SUBMIT
+2026-10-06 10:53:01,https://www.office.com/,Microsoft 365,9,SERVER_REDIRECT
+2026-10-06 10:55:40,https://mail.vardhanagro.example/owa/,Outlook - Vardhan Agro,213,TYPED
+2026-10-09 09:41:10,https://erp.vardhanagro.example/ap/vendors/KL-0041,Vendor Master - Kesar Logistics,17,LINK
+2026-10-12 16:14:25,https://www.gst.gov.example/search/taxpayer?q=kesar,GST Search (simulated),1,TYPED
+2026-10-13 13:28:44,https://netbanking.fictbank-a.example/corp/login,FictBank A Corporate Banking,64,TYPED
+2026-10-13 13:36:10,https://netbanking.fictbank-a.example/corp/payee/add,Add Beneficiary,3,LINK
+2026-10-13 13:40:22,https://netbanking.fictbank-a.example/corp/rtgs/confirm?ref=UTRFICT26101300481,RTGS Confirmation,1,FORM_SUBMIT
+2026-10-16 12:05:51,https://netbanking.fictbank-a.example/corp/login,FictBank A Corporate Banking,65,TYPED
+2026-10-16 12:10:09,https://netbanking.fictbank-a.example/corp/rtgs/confirm?ref=UTRFICT26101600917,RTGS Confirmation,1,FORM_SUBMIT
+2026-10-20 10:44:30,https://cybercrime.gov.in/,National Cyber Crime Reporting Portal,1,TYPED

@@ -1,0 +1,6 @@
+IP CORRELATION: e-mail origin IPs vs mailbox audit log
+============================================================
+E01_phish_m365_password_expiry.eml         origin 192.0.2.88     -> MATCH: 10 audit events (FileDownloaded, MailItemsAccessed, New-InboxRule, Set-Mailbox, UserLoggedIn, UserLoginFailed)
+E02_vendor_bank_change_lookalike.eml       origin 192.0.2.131    -> MATCH: 4 audit events (SoftDelete, UserLoggedIn)
+E03_md_impersonation_spoofed.eml           origin 192.0.2.131    -> MATCH: 4 audit events (SoftDelete, UserLoggedIn)
+E04_legit_vendor_invoice_baseline.eml      origin 203.0.113.77   -> no mailbox activity

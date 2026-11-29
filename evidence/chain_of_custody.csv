@@ -1,0 +1,7 @@
+item_id,description,source,acquired_by,acquired_at_ist,method,storage
+EV-01,Four suspicious/baseline emails (.eml),Exchange mailbox nidhi.sharma (eDiscovery export),Investigator (student),2026-10-20 15:30,eDiscovery content search export; native .eml,Encrypted evidence drive ED-01
+EV-02,Mailbox unified audit log (CSV),M365 Purview audit search 01-Oct to 20-Oct,Investigator (student),2026-10-20 15:45,Admin export; read-only role,Encrypted evidence drive ED-01
+EV-03,Chrome History export (CSV) from WS-ACC-07,Disk image WS-ACC-07.E01 (write-blocked),Investigator (student),2026-10-20 17:10,Image via hardware write blocker; History SQLite parsed to CSV,Encrypted evidence drive ED-01
+EV-04,Bank statements and beneficiary trail (CSV),FictBank A + bank replies to NCRP (sim),Investigator (student),2026-10-23 11:00,Official bank response letters converted to CSV,Encrypted evidence drive ED-01
+EV-05,Account KYC observations (CSV),Bank replies to LEA notice (sim),Investigator (student),2026-10-24 16:00,Transcribed from bank replies,Encrypted evidence drive ED-01
+EV-06,Freeze actions (CSV),NCRP / bank nodal officers (sim),Investigator (student),2026-10-20 18:00,Transcribed from acknowledgements,Encrypted evidence drive ED-01

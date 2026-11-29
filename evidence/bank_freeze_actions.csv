@@ -1,0 +1,5 @@
+timestamp_ist,account_id,action,requested_by,note
+2026-10-20 13:55:00,M1-7731,Debit freeze / lien on balance,NCRP ack 3110260045XXX (sim) via 1930,Balance at freeze time
+2026-10-20 14:05:00,M3-6814,Debit freeze / lien on balance,NCRP ack 3110260045XXX (sim) via 1930,Balance at freeze time
+2026-10-20 14:12:00,M4-9032,Debit freeze / lien on balance,NCRP ack 3110260045XXX (sim) via 1930,Balance at freeze time
+2026-10-20 14:30:00,M2-5520,Debit freeze,NCRP ack 3110260045XXX (sim) via 1930,Account already emptied

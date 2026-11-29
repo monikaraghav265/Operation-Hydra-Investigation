@@ -1,0 +1,43 @@
+OPERATION HYDRA - FUND TRACE (simulated data)
+============================================================
+Total debited from victim VAE-0001: Rs 86.00 lakh
+
+Transfers by hop:
+  [hop 0->1] 2026-10-13 13:40:22 T001 VAE-0001  -> M1-7731        Rs 48.00 lakh RTGS
+  [hop 1->2] 2026-10-13 15:02:10 T002 M1-7731   -> M2-5520        Rs 19.00 lakh IMPS
+  [hop 1->2] 2026-10-13 15:05:44 T003 M1-7731   -> M3-6814        Rs 17.00 lakh IMPS
+  [hop 1->2] 2026-10-13 15:09:30 T004 M1-7731   -> M4-9032        Rs 11.50 lakh NEFT
+  [hop 2->3] 2026-10-13 16:40:00 T005 M2-5520   -> CX-HOT1        Rs 18.50 lakh IMPS
+  [hop 2->3] 2026-10-13 19:12:00 T006 M2-5520   -> ATM-CASH        Rs 0.50 lakh ATM
+  [hop 2->3] 2026-10-14 10:15:00 T007 M3-6814   -> ATM-CASH        Rs 4.00 lakh ATM
+  [hop 2->3] 2026-10-14 11:30:00 T008 M3-6814   -> GC-MERCH        Rs 3.00 lakh CARD
+  [hop 2->3] 2026-10-14 12:05:00 T009 M4-9032   -> CX-HOT1        Rs 10.00 lakh IMPS
+  [hop 0->1] 2026-10-16 12:10:09 T010 VAE-0001  -> M1-7731        Rs 38.00 lakh RTGS
+  [hop 1->2] 2026-10-16 13:20:00 T011 M1-7731   -> M4-9032        Rs 15.00 lakh IMPS
+  [hop 1->2] 2026-10-16 13:24:00 T012 M1-7731   -> M3-6814         Rs 8.00 lakh IMPS
+  [hop 2->3] 2026-10-17 10:02:00 T013 M4-9032   -> CX-HOT1        Rs 13.00 lakh IMPS
+  [hop 2->3] 2026-10-17 11:45:00 T014 M3-6814   -> ATM-CASH        Rs 2.00 lakh ATM
+
+Mule accounts (layering):
+  M1-7731 hop 1 | FictBank C | opened 2026-09-28 | first in->out 81 min | balance left Rs 15.50 lakh
+      KYC: Opened online with PAN/Aadhaar of an unrelated person (identity theft); name mimics vendor; same device fingerprint as M4 at account opening
+  M2-5520 hop 2 | FictBank D | opened 2026-10-09 | first in->out 97 min | balance left Rs 0.00 lakh
+      KYC: Video-KYC with identity of Vardhan employee E-1043 (leaked HR file)
+  M3-6814 hop 2 | FictBank E | opened 2026-10-10 | first in->out 1149 min | balance left Rs 16.00 lakh
+      KYC: Video-KYC with identity of Vardhan employee E-1187 (leaked HR file)
+  M4-9032 hop 2 | FictBank C | opened 2026-08-19 | first in->out 1255 min | balance left Rs 3.50 lakh
+      KYC: Shell firm; GSTIN not active; same device fingerprint as M1 at account opening
+
+Reconciliation:
+  EXIT  CX-HOT1        Rs 41.50 lakh  (48.3%)
+  EXIT  ATM-CASH        Rs 6.50 lakh  (7.6%)
+  EXIT  GC-MERCH        Rs 3.00 lakh  (3.5%)
+  HELD  M1-7731        Rs 15.50 lakh  (18.0%)
+  HELD  M3-6814        Rs 16.00 lakh  (18.6%)
+  HELD  M4-9032         Rs 3.50 lakh  (4.1%)
+  Sum = Rs 86.00 lakh  -> RECONCILED
+  Recoverable via freeze: Rs 35.00 lakh (40.7%)
+
+Attribution links:
+  shared device fingerprint: M1-7731, M4-9032
+  identity from leaked HR file: M2-5520, M3-6814
